@@ -41,6 +41,8 @@ python scripts/plot_results.py --results results_reproduced --output assets_repr
 
 ## Сдача
 
-Пакет готов для помещения в GitHub/GitLab. Ссылка на удалённый учебный репозиторий и форма сдачи в исходных материалах не предоставлены. Внешняя публикация и отправка формы пока не выполнены.
+Публичный репозиторий: [BorisTerminator/visdrone-yolo-distillation](https://github.com/BorisTerminator/visdrone-yolo-distillation).
+
+Основной файл для проверки ДЗ1 — [REPORT.md](REPORT.md). Форма сдачи в исходных материалах не предоставлена; отправка формы пока не выполнена.
 
 Чужие датасеты, веса и исходники Ultralytics в пакет не включены. Для них действуют условия соответствующих проектов; ссылки приведены в отчёте.
