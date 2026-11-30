@@ -1,0 +1,14 @@
+{
+  "supported_activities": [
+    "ProfilerActivity.CPU"
+  ],
+  "trace_categories": {
+    "user_annotation": 500,
+    "cpu_op": 27520,
+    "cpu_instant_event": 10800,
+    "": 7,
+    "Trace": 1
+  },
+  "has_kernel_trace": false,
+  "interpretation": "CUDA columns are legacy fallback timings, not pure kernel durations. Use clean CUDA Event benchmarks for latency; profiler CPU times are instrumented."
+}

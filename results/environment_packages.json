@@ -1,0 +1,11 @@
+{
+  "torch": "2.6.0+cu124",
+  "torchvision": "0.21.0+cu124",
+  "ultralytics": "8.4.65",
+  "ultralytics-thop": "2.0.20",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "pandas": "2.3.3",
+  "Pillow": "12.2.0",
+  "PyYAML": "6.0.3"
+}
