@@ -152,7 +152,7 @@ def probe(path, image_path, iterations):
             inference.append((decoded_at - forward) * 1000)
             end_to_end.append((finish - start) * 1000)
     return {
-        "runtime": "ONNX Runtime CPU, 2 threads, FP32",
+        "runtime": "ONNX Runtime CPU, 2 threads",
         "input_image": str(image_path),
         "iterations": iterations,
         "forward_p50_ms": statistics.median(inference),
