@@ -1,0 +1,11 @@
+{
+  "board": "Milk-V Duo 256M",
+  "soc": "SG2002",
+  "compiler_target": "cv181x",
+  "ram_mib": 256,
+  "freertos_reserved_mib": 2,
+  "ion_reserved_mib": 75,
+  "cvimodel_goal_mib": 4,
+  "first_input_size": 320,
+  "memory_map_source": "https://github.com/milkv-duo/duo-buildroot-sdk-v2/blob/v2.0.1/build/boards/cv181x/sg2002_milkv_duo256m_musl_riscv64_sd/memmap.py"
+}

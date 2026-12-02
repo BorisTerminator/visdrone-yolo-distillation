@@ -6,3 +6,5 @@ assets_reproduced/
 *.pt
 *.onnx
 datasets/
+build/
+*.cvimodel
