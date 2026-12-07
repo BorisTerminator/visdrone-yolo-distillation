@@ -1,0 +1,10 @@
+{
+  "control_hz": 250,
+  "initial_tilt_deg": 18.0,
+  "post_disturbance_peak_tilt_deg": 8.8749462790217,
+  "final_tilt_deg": 1.1517062080572742e-06,
+  "height_rmse_m": 0.004476295216155129,
+  "min_motor_command": 0.0,
+  "max_motor_command": 1.0,
+  "horizontal_drift_m": 3.157447230410973
+}
